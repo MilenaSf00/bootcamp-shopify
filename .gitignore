@@ -1,0 +1,10 @@
+# Configurações locais do Shopify CLI
+.shopify/
+config/settings_data.json
+
+# Node modules (caso use pacotes npm futuramente)
+node_modules/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

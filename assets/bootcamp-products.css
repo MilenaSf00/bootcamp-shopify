@@ -1,0 +1,32 @@
+/* Componente Principal (Block) - Cria um grid responsivo */
+.bootcamp-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Parte do Componente (Element) - Estilo do card de cada produto */
+.bootcamp-products__card {
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  background-color: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.bootcamp-products__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Variação (Modifier) - Preço riscado de comparação */
+.bootcamp-products__price--compare {
+  text-decoration: line-through;
+  color: #888888;
+  margin-right: 8px;
+  font-size: 0.9em;
+}
